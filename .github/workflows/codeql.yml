@@ -12,4 +12,4 @@ permissions:
   contents: read
 jobs:
   analyze:
-    uses: mapgie/android-Actions/.github/workflows/codeql.yml@dd75ec70a809295343d167556395fc3cfddb0242
+    uses: mapgie/android-Actions/.github/workflows/codeql.yml@babf57d2f16a57796b284d433c37fa4a43accd90
